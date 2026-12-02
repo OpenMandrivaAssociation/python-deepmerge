@@ -1,10 +1,10 @@
 Name:		python-deepmerge
 Version:	2.1.0
-Release:	1
+Release:	2
 Summary:	A toolset for deeply merging Python dictionaries.
 License:	MIT
 Group:		Development/Python
-URL:		http://deepmerge.readthedocs.io/en/latest/
+URL:		https://deepmerge.readthedocs.io/en/latest/
 Source0:	deepmerge-2.1.0.tar.gz
 BuildArch:	noarch
 BuildSystem:	python
